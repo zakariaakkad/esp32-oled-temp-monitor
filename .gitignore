@@ -1,0 +1,11 @@
+windows/sensor-library/
+**/monitor.log*
+**/status.json
+**/excluded-serial-devices.json
+**/__pycache__/
+*.bin
+*.elf
+*.hex
+*.dll
+*.exe
+.env
