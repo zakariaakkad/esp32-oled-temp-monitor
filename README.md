@@ -79,3 +79,7 @@ The code is a first release candidate, not physically tested across all boards. 
 [NL handleiding](docs/README.nl.md) · [Espressif I2C docs](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/i2c.html) · [U8g2](https://github.com/olikraus/u8g2) · [ArduinoJson](https://arduinojson.org/) · [MicroPython](https://micropython.org/) · [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)
 
 Dependencies remain under their respective upstream licenses and are not bundled.
+
+## Additional homelab documentation
+
+Independent of the ESP32 monitor: [Intel Wi-Fi on TrueNAS with a Debian VM and secured hotspot](docs/truenas-wifi/README.md) · [Uitgebreide Nederlandse handleiding](docs/truenas-wifi/README.nl.md). This is an experimental, documented VM approach, not a verified native TrueNAS kernel modification.
